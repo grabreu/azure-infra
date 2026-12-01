@@ -6,8 +6,8 @@ param amount int
 @description('Email addresses notified when a budget threshold is crossed.')
 param contactEmails array
 
-@description('First day of the month the budget starts counting from.')
-param startDate string = utcNow('yyyy-MM-01')
+@description('First day of the month the budget starts counting from. Fixed: Azure rejects changes to the start date of an existing budget.')
+param startDate string = '2026-11-01'
 
 resource budget 'Microsoft.Consumption/budgets@2023-05-01' = {
   name: 'budget-grabreu-prod'
