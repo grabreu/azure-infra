@@ -13,6 +13,13 @@ param modelDeployments array = [
     sku: 'GlobalStandard'
     capacity: 10
   }
+  {
+    name: 'text-embedding-3-small'
+    model: 'text-embedding-3-small'
+    version: '1'
+    sku: 'GlobalStandard'
+    capacity: 10
+  }
 ]
 
 resource foundry 'Microsoft.CognitiveServices/accounts@2025-06-01' = {
