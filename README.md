@@ -18,6 +18,7 @@ All in `rg-grabreu-prod-brs`, tagged `project=platform`, `env=prod`, `owner=grab
 | Storage account (shared key access disabled; one table per project)                                                   | `stgrabreuprodbrs`                     |
 | Foundry account (Entra-only, no API keys; `gpt-4.1-nano`, `text-embedding-3-small` deployments shared by all projects) | `ais-grabreu-prod-brs`                 |
 | Key Vault (RBAC authorization, soft delete 7 days, purge protection off, public network access)                       | `kv-grabreu-prod-brs`                  |
+| Cosmos DB for NoSQL account (free tier, Entra-only; one database and container per project)                           | `cosmos-grabreu-prod-brs`              |
 | Action group                                                                                                          | `ag-grabreu-prod-brs`                  |
 | Log ingestion alert (4 GB of the 5 GB free monthly allowance)                                                         | `alert-grabreu-prod-brs`               |
 | Error alert (any `fail:` or `crit:` console log line from a Container App, 15-minute window)                          | `alert-grabreu-errors-prod-brs`        |

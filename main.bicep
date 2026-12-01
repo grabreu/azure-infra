@@ -77,6 +77,15 @@ module kv 'modules/kv.bicep' = {
   }
 }
 
+module cosmos 'modules/cosmos.bicep' = {
+  name: 'cosmos-deploy'
+  scope: resourceGroup(rg.name)
+  params: {
+    location: location
+    tags: tags
+  }
+}
+
 module policy 'modules/policy.bicep' = {
   name: 'policy-deploy'
   scope: resourceGroup(rg.name)
