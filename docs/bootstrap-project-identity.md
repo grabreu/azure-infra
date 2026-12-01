@@ -63,7 +63,7 @@ $foundryId = az cognitiveservices account show --name ais-grabreu-prod-brs --res
 az role assignment create --assignee-object-id $app --assignee-principal-type ServicePrincipal --role "Cognitive Services OpenAI User" --scope $foundryId
 ```
 
-Endpoint: `https://ais-grabreu-prod-brs.openai.azure.com/`; deployment: `gpt-4.1-nano`. A Foundry project is only needed for agents or the Foundry portal; it lives in the project's own `infra/`.
+Endpoint: `https://ais-grabreu-prod-brs.openai.azure.com/`; deployments: `gpt-4.1-nano`, `text-embedding-3-small`. A Foundry project is only needed for agents or the Foundry portal; it lives in the project's own `infra/`.
 
 ## Key Vault access
 
